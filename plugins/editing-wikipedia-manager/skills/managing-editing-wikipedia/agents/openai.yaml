@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editing Wikipedia Manager"
+  short_description: "Manage local reviews and publish your own channels"
+  default_prompt: "Help me work on my Editing Wikipedia channel. Explain one small step at a time."

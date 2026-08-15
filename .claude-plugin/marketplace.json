@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "debuti-editing-wikipedia",
+  "owner": {
+    "name": "Debuti"
+  },
+  "description": "Editing Wikipedia tools for approved channel managers.",
+  "plugins": [
+    {
+      "name": "editing-wikipedia-manager",
+      "source": "./plugins/editing-wikipedia-manager",
+      "description": "Beginner-friendly live local authoring on Mac and Windows, manager media, finished-guide imports, and guarded publication for Editing Wikipedia channel managers.",
+      "category": "productivity",
+      "tags": [
+        "editing",
+        "video-review",
+        "guides"
+      ]
+    }
+  ]
+}

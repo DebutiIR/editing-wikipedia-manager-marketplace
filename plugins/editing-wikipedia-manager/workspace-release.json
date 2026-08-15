@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": "1.3.2",
+  "managedFiles": [
+    {
+      "source": "assets/manager-app/Open Shot Notes.html",
+      "target": "Open Shot Notes.html"
+    },
+    {
+      "source": "assets/manager-app/assets/shot-notes.css",
+      "target": "assets/shot-notes.css"
+    },
+    {
+      "source": "assets/manager-app/assets/shot-notes.js",
+      "target": "assets/shot-notes.js"
+    }
+  ]
+}

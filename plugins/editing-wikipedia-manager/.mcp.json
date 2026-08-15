@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "shot-notes-manager": {
+      "type": "http",
+      "url": "https://shot-notes-manager-connector.morning-forest-fe7d.workers.dev/mcp",
+      "alwaysLoad": true
+    }
+  }
+}
